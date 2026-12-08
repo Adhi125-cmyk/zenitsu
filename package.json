@@ -1,0 +1,22 @@
+{
+  "name": "tradestep",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "apps/api"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w @tradestep/api\" \"npm run dev -w @tradestep/web\"",
+    "build": "npm run build -w @tradestep/api && npm run build -w @tradestep/web",
+    "test": "npm run test -w @tradestep/api",
+    "lint": "npm run lint -w @tradestep/api && npm run lint -w @tradestep/web",
+    "db:generate": "npm run db:generate -w @tradestep/api",
+    "db:migrate": "npm run db:migrate -w @tradestep/api",
+    "db:studio": "npm run db:studio -w @tradestep/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.3"
+  }
+}

@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#07111f;color:#e8eef6;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+.container{width:min(1180px,calc(100% - 40px));margin-inline:auto}
+.panel{background:linear-gradient(145deg,rgba(19,34,52,.96),rgba(12,24,39,.96));border:1px solid #223247;border-radius:18px}
+.muted{color:#91a2b8}
+.eyebrow{color:#35d39a;font-size:.75rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:11px;padding:12px 17px;font-weight:750;background:#35d39a;color:#062018;transition:.2s}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.06)}
+.btn-secondary{background:#17283b;color:#e8eef6;border:1px solid #30465e}
+.grid-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:850px){.grid-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.grid-cards{grid-template-columns:1fr}.container{width:min(100% - 28px,1180px)}}

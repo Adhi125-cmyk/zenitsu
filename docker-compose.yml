@@ -1,0 +1,24 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: tradestep
+      POSTGRES_PASSWORD: change-me
+      POSTGRES_DB: tradestep
+    ports: ["5432:5432"]
+    volumes: [tradestep_pg:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tradestep -d tradestep"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    ports: ["6379:6379"]
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes: [tradestep_redis:/data]
+volumes:
+  tradestep_pg:
+  tradestep_redis:

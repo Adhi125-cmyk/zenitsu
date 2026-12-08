@@ -1,0 +1,14 @@
+{
+  "project": "TRADESTEP",
+  "version": "1.0.0",
+  "generated_files": 47,
+  "major_components": [
+    "Next.js frontend",
+    "Express API",
+    "Prisma PostgreSQL schema",
+    "Docker Compose",
+    "integration and deployment documentation"
+  ],
+  "real_money_trading": "disabled by default; broker approval and implementation required",
+  "market_data": "disconnected until licensed provider credentials and adapter implementation are configured"
+}

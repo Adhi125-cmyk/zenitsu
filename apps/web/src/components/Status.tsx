@@ -1,0 +1,1 @@
+export function Status({children,ok=false}:{children:React.ReactNode,ok?:boolean}){return <span style={{display:'inline-flex',alignItems:'center',gap:7,border:'1px solid #30465e',borderRadius:999,padding:'6px 10px',fontSize:11,color:ok?'#65e5b2':'#b5c2d1'}}><i style={{width:7,height:7,borderRadius:20,background:ok?'#35d39a':'#e5a94b'}}/>{children}</span>}
